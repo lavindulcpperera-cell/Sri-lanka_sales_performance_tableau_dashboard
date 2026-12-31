@@ -46,9 +46,12 @@ One interactive Tableau dashboard that breaks down LKR 14.56M in Sri Lankan reta
 
 **Data packaged as a Tableau extract**
 
-**Key Insights From the dashboard**
 
-1)Western Province leads with **LKR 4.27M **, followed by Central with **LKR 2.39M**.
+
+
+***Key Insights From the dashboard***
+
+1)Western Province leads with ***LKR 4.27M***, followed by Central with **LKR 2.39M**.
 
 2)**Mobiles & Tablets dominate**, contributing 58% of order value.
 
