@@ -1,4 +1,5 @@
 # Sri_lanka_sales_performance_tableau_dashboard
+Customer Revenue Analysis
 Interactive Tableau dashboard analyzing customer revenue across Sri Lanka by province, month, age, gender and category using synthetic data
 
 
@@ -20,7 +21,7 @@ Interactive Tableau dashboard analyzing customer revenue across Sri Lanka by pro
 <img width="1212" height="813" alt="image" src="https://github.com/user-attachments/assets/ca500066-6c06-411a-8da1-f46267b6b244" />
 
 Who Buys, Where and When?                   
-Customer Revenue Analysis
+
 
 One interactive Tableau dashboard that breaks down LKR 14.56M in Sri Lankan retail order value by province, month, age, gender and product category.
 
@@ -71,17 +72,17 @@ Quantity vs Discount	- Is there a link between discounts and quantity ordered?
    
 **Techniques Used**
 
-**Calculated fields for male and female revenue
+**Calculated fields for male and female revenue**
 
-10-year age bins
+**10-year age bins**
 
-Percent-of-total table quick calculation for regional share
+**Percent-of-total table quick calculation for regional share**
 
-Filled map using generated chart
+**Filled map using generated chart**
 
-Dashboard filter actions for cross-filtering
+**Dashboard filter actions for cross-filtering**
 
-Data packaged as a Tableau extract**
+**Data packaged as a Tableau extract**
 
 
 **⚠️ About the Data**
