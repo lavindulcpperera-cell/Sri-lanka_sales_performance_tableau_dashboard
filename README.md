@@ -3,6 +3,9 @@ Interactive Tableau dashboard analyzing customer revenue across Sri Lanka by pro
 <img width="1917" height="992" alt="image" src="https://github.com/user-attachments/assets/9053d919-9f0f-4de8-8c5e-b89cbe3d7b29" />
 
 
+
+
+
 <img width="1655" height="703" alt="image" src="https://github.com/user-attachments/assets/c54e16c8-b52d-492b-ad08-f6ea78271c8e" />
 
 
