@@ -65,8 +65,6 @@ Dashboard revenue is the sum of total across all order statuses, including cance
 
 **What’s Inside ?**
 
-**Data packaged as a Tableau extract**
-
 **View**               
 Revenue per State	 -  Which provinces generate the most?
 
