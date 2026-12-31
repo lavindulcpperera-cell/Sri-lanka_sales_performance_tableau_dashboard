@@ -31,6 +31,19 @@ One interactive Tableau dashboard that breaks down LKR 14.56M in Sri Lankan reta
 
 <img width="800" height="128" alt="image" src="https://github.com/user-attachments/assets/ec219ff1-2ddf-40ed-83c6-750165177bd2" />
 
+**Techniques Used**
+
+**Calculated fields for male and female revenue**
+
+**10-year age bins**
+
+**Percent-of-total table quick calculation for regional share**
+
+**Filled map using generated chart**
+
+**Dashboard filter actions for cross-filtering**
+
+**Data packaged as a Tableau extract**
 
 
 
@@ -50,6 +63,7 @@ Dashboard revenue is the sum of total across all order statuses, including cance
 
 **What’s Inside ?**
 
+**Data packaged as a Tableau extract**
 
 **View**               
 Revenue per State	 -  Which provinces generate the most?
@@ -74,22 +88,6 @@ Quantity vs Discount	- Is there a link between discounts and quantity ordered?
 4) Click a mark, such as a province or month, to filter the other views. Click it again to clear.
 5) Use the Category filter to focus the gender comparison.
    
-**Techniques Used**
-
-**Calculated fields for male and female revenue**
-
-**10-year age bins**
-
-**Percent-of-total table quick calculation for regional share**
-
-**Filled map using generated chart**
-
-**Dashboard filter actions for cross-filtering**
-
-**Data packaged as a Tableau extract**
-
-
-
 
 **About the Data**
 
