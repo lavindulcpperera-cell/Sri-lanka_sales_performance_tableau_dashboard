@@ -33,17 +33,12 @@ One interactive Tableau dashboard that breaks down LKR 14.56M in Sri Lankan reta
 
 **Techniques Used**
 
-**Calculated fields for male and female revenue**
-
-**10-year age bins**
-
-**Percent-of-total table quick calculation for regional share**
-
-**Filled map using generated chart**
-
-**Dashboard filter actions for cross-filtering**
-
-**Data packaged as a Tableau extract**
+1)**Calculated fields for male and female revenue**
+2)**10-year age bins**
+3)**Percent-of-total table quick calculation for regional share**
+4)**Filled map using generated chart**
+5)**Dashboard filter actions for cross-filtering**
+6)**Data packaged as a Tableau extract**
 
 
 
