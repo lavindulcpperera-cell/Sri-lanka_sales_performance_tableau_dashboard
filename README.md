@@ -27,12 +27,16 @@ One interactive Tableau dashboard that breaks down LKR 14.56M in Sri Lankan reta
 
 <img width="800" height="128" alt="image" src="https://github.com/user-attachments/assets/ec219ff1-2ddf-40ed-83c6-750165177bd2" />
 
-** Key Insights From the dashbaord**
+** Key Insights From the dashboard**
 
 1)Western Province leads with **LKR 4.27M **, followed by Central with **LKR 2.39M**.
+
 2)**Mobiles & Tablets dominate**, contributing 58% of order value.
+
 3)**Female customers account** for 59% of order value.
+
 4)Ages **20–29** are the **top age group** at LKR 3.29M.
+
 5)December 2020 and May 2021 are the peaks, each about LKR 2.03M.
 
 Dashboard revenue is the sum of total across all order statuses, including cancelled and refunded orders. It is not net or realised revenue.
@@ -40,14 +44,14 @@ Dashboard revenue is the sum of total across all order statuses, including cance
 **What’s Inside**
 
 
-**View**                        **Question  it answers**
-Revenue per State	               Which provinces generate the most?
-Visual Map	                     How is revenue spread geographically?
-Revenue per Month	               How does it move over the year?
-Revenue per Age	                 Which age groups spend most?
-Revenue Share by Region	         How large is each region’s share?
-Gender-Wise Sales                How do male and female spending compare by category?
-Quantity vs Discount	           Is there a link between discounts and quantity ordered?
+**View**                **Question  it answers**
+Revenue per State	 -  Which provinces generate the most?
+Visual Map - How is revenue spread geographically?
+Revenue per Month	- How does it move over the year?
+Revenue per Age - Which age groups spend most?
+Revenue Share by Region - How large is each region’s share?
+Gender-Wise Sales - How do male and female spending compare by category?
+Quantity vs Discount	- Is there a link between discounts and quantity ordered?
 
 **How to Explore**
 
