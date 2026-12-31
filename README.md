@@ -86,6 +86,6 @@ Quantity vs Discount	- Is there a link between discounts and quantity ordered?
 **Data packaged as a Tableau extract**
 
 
-**⚠️ About the Data**
+**About the Data**
 
 The dataset provided is synthetic, created for learning and portfolio purposes. It does not describe real customers or real business performances
