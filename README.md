@@ -31,6 +31,9 @@ One interactive Tableau dashboard that breaks down LKR 14.56M in Sri Lankan reta
 
 <img width="800" height="128" alt="image" src="https://github.com/user-attachments/assets/ec219ff1-2ddf-40ed-83c6-750165177bd2" />
 
+
+
+
 **Key Insights From the dashboard**
 
 1)Western Province leads with **LKR 4.27M **, followed by Central with **LKR 2.39M**.
@@ -84,6 +87,8 @@ Quantity vs Discount	- Is there a link between discounts and quantity ordered?
 **Dashboard filter actions for cross-filtering**
 
 **Data packaged as a Tableau extract**
+
+
 
 
 **About the Data**
