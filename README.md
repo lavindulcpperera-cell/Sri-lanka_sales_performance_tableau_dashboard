@@ -92,3 +92,4 @@ Quantity vs Discount	- Is there a link between discounts and quantity ordered?
 **About the Data**
 
 The dataset provided is synthetic, created for learning and portfolio purposes. It does not describe real customers or real business performances
+#Tableau #DataAnalytics #DataVisualization #SalesDashboard  #DataAnalystIntern
