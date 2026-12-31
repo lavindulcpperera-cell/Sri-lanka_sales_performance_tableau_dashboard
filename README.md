@@ -1,5 +1,7 @@
 # Sri_lanka_sales_performance_tableau_dashboard
 Interactive Tableau dashboard analyzing customer revenue across Sri Lanka by province, month, age, gender and category using synthetic data
+
+
 <img width="1917" height="992" alt="image" src="https://github.com/user-attachments/assets/9053d919-9f0f-4de8-8c5e-b89cbe3d7b29" />
 
 
@@ -23,11 +25,11 @@ Customer Revenue Analysis
 One interactive Tableau dashboard that breaks down LKR 14.56M in Sri Lankan retail order value by province, month, age, gender and product category.
 
 
-** Overall Details**
+**Overall Details**
 
 <img width="800" height="128" alt="image" src="https://github.com/user-attachments/assets/ec219ff1-2ddf-40ed-83c6-750165177bd2" />
 
-** Key Insights From the dashboard**
+**Key Insights From the dashboard**
 
 1)Western Province leads with **LKR 4.27M **, followed by Central with **LKR 2.39M**.
 
@@ -46,11 +48,17 @@ Dashboard revenue is the sum of total across all order statuses, including cance
 
 **View**                **Question  it answers**
 Revenue per State	 -  Which provinces generate the most?
+
 Visual Map - How is revenue spread geographically?
+
 Revenue per Month	- How does it move over the year?
+
 Revenue per Age - Which age groups spend most?
+
 Revenue Share by Region - How large is each region’s share?
+
 Gender-Wise Sales - How do male and female spending compare by category?
+
 Quantity vs Discount	- Is there a link between discounts and quantity ordered?
 
 **How to Explore**
@@ -64,12 +72,18 @@ Quantity vs Discount	- Is there a link between discounts and quantity ordered?
 **Techniques Used**
 
 **Calculated fields for male and female revenue
+
 10-year age bins
+
 Percent-of-total table quick calculation for regional share
+
 Filled map using generated chart
+
 Dashboard filter actions for cross-filtering
+
 Data packaged as a Tableau extract**
 
 
 **⚠️ About the Data**
+
 The dataset provided is synthetic, created for learning and portfolio purposes. It does not describe real customers or real business performances
