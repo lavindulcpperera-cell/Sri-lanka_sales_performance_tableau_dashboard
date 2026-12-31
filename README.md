@@ -48,7 +48,7 @@ One interactive Tableau dashboard that breaks down LKR 14.56M in Sri Lankan reta
 
 Dashboard revenue is the sum of total across all order statuses, including cancelled and refunded orders. It is not net or realised revenue.
 
-**What’s Inside**
+**What’s Inside ?**
 
 
 **View**               
@@ -66,7 +66,7 @@ Gender-Wise Sales - How do male and female spending compare by category?
 
 Quantity vs Discount	- Is there a link between discounts and quantity ordered?
 
-**How to Explore**
+**How to Explore ?**
 
 1) Download Tableau_Customer_Revenue_Analysis.twbx.
 2) Open it in Tableau Desktop or the free Tableau Public app (version 2026.3 or later recommended).
